@@ -24,6 +24,12 @@ aus dem Haushalt. Ziel zunächst HACS als benutzerdefiniertes Repository, nicht 
 Version: Weil Beta, erscheint der Stand als **0.1.0** (Release `v0.1.0`). Was unten im Protokoll „v0.2.0" heißt, war
 die interne Zählung vor der Veröffentlichung und ist inhaltlich die öffentliche 0.1.0.
 
+Veröffentlicht am 07.12.2026: öffentliches Repository mit Beschreibung und Themen, Release `v0.1.0` (kein
+Pre-Release, damit HACS es ohne Beta-Schalter anzeigt). Hassfest, HACS-Prüfung (mit Icon, ohne `ignore: brands`) und
+Kern-Tests auf GitHub grün. Commits mit der noreply-Adresse von GitHub (`git config user.email` nur in diesem
+Repository). Die Fassung auf dem eigenen Home Assistant trägt noch die Versionsnummer 0.2.0 und hat kein Icon; beim
+nächsten `tools/deploy_ha.py` wird das angeglichen.
+
 Weitere Modelle bestätigen: Der Nutzer hat nur H6022, H6841, H6870 und H70D1. Andere Modelle bestätigen Anwender über
 GitHub-Issues (README bittet darum).
 
