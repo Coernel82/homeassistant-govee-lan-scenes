@@ -1,0 +1,17 @@
+{
+  "entity": {
+    "select": {
+      "scene": {
+        "default": "mdi:palette"
+      },
+      "favorite_scene": {
+        "default": "mdi:star"
+      }
+    },
+    "button": {
+      "reload_catalog": {
+        "default": "mdi:cloud-download"
+      }
+    }
+  }
+}

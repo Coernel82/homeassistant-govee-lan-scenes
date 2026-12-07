@@ -1,0 +1,83 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Govee LAN Scenes",
+        "menu_options": {
+          "scan": "Netzwerk nach Leuchten durchsuchen",
+          "manual": "IP-Adresse und Modell von Hand eingeben"
+        }
+      },
+      "scan": {
+        "title": "Gefundene Leuchten",
+        "description": "Leuchte zum Hinzufügen auswählen.",
+        "data": {
+          "device": "Leuchte"
+        }
+      },
+      "manual": {
+        "title": "Leuchte von Hand hinzufügen",
+        "description": "IP-Adresse und Modell der Leuchte eingeben. In der Govee-Home-App muss LAN Control für die Leuchte eingeschaltet sein. Der Leuchte im Router eine feste IP-Adresse geben. Hat bei der Suche keine Leuchte geantwortet, belegt eventuell eine andere Integration wie \"Govee lights local\" den UDP-Port 4002; dann IP-Adresse und Modell von Hand eingeben.",
+        "data": {
+          "host": "IP-Adresse",
+          "model": "Modell"
+        },
+        "data_description": {
+          "host": "IPv4-Adresse der Leuchte, zum Beispiel 192.168.1.50.",
+          "model": "Modellnummer der Leuchte, zum Beispiel H6022."
+        }
+      },
+      "link": {
+        "title": "Mit einer Leuchte verknüpfen",
+        "description": "Optional die Leuchte wählen, die du schon mit einer anderen Integration steuerst.",
+        "data": {
+          "light_entity": "Licht"
+        },
+        "data_description": {
+          "light_entity": "Die Szenen erscheinen dann am Gerät dieses Lichts, neben Ein/Aus und Farbe. Leer lassen für ein eigenes Govee-Gerät."
+        }
+      }
+    },
+    "error": {
+      "no_devices_found": "Keine Leuchte hat geantwortet. In der Govee-Home-App muss LAN Control eingeschaltet sein, und eine andere Integration wie \"Govee lights local\" belegt eventuell den UDP-Port 4002. IP-Adresse und Modell von Hand eingeben.",
+      "invalid_host": "Das ist keine gültige IPv4-Adresse.",
+      "invalid_model": "Das ist keine gültige Govee-Modellnummer, zum Beispiel H6022."
+    },
+    "abort": {
+      "already_configured": "Diese Leuchte ist bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "select": {
+      "scene": {
+        "name": "Szene"
+      },
+      "favorite_scene": {
+        "name": "Lieblingsszene"
+      }
+    },
+    "button": {
+      "reload_catalog": {
+        "name": "Szenenkatalog neu laden"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen",
+        "data": {
+          "light_entity": "Licht",
+          "favorites": "Lieblingsszenen"
+        },
+        "data_description": {
+          "light_entity": "Die Szenen erscheinen am Gerät dieses Lichts. Feld leeren, damit sie wieder ein eigenes Govee-Gerät bekommen.",
+          "favorites": "Szenen für die zusätzliche Auswahl „Lieblingsszene“, in der gewählten Reihenfolge. Leer lassen, um sie zu entfernen."
+        }
+      }
+    },
+    "abort": {
+      "not_loaded": "Die Leuchte ist nicht geladen. Warten, bis sie eingerichtet ist, dann erneut versuchen."
+    }
+  }
+}

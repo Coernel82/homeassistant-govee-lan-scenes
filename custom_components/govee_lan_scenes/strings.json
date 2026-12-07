@@ -1,0 +1,83 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Govee LAN Scenes",
+        "menu_options": {
+          "scan": "Search the network for lights",
+          "manual": "Enter IP address and model manually"
+        }
+      },
+      "scan": {
+        "title": "Found lights",
+        "description": "Select the light to add.",
+        "data": {
+          "device": "Light"
+        }
+      },
+      "manual": {
+        "title": "Add a light manually",
+        "description": "Enter the IP address and model of the light. LAN Control must be switched on for the light in the Govee Home app. Give the light a fixed IP address in your router. If no light was found, none answered: another integration such as \"Govee lights local\" may be holding UDP port 4002, so enter IP address and model by hand.",
+        "data": {
+          "host": "IP address",
+          "model": "Model"
+        },
+        "data_description": {
+          "host": "IPv4 address of the light, for example 192.168.1.50.",
+          "model": "Model number of the light, for example H6022."
+        }
+      },
+      "link": {
+        "title": "Link to a light",
+        "description": "Optionally pick the light that you already control with another integration.",
+        "data": {
+          "light_entity": "Light"
+        },
+        "data_description": {
+          "light_entity": "The scene entities will appear on the device of this light, next to on/off and color. Leave empty to create a separate Govee device."
+        }
+      }
+    },
+    "error": {
+      "no_devices_found": "No light answered. LAN Control must be on in the Govee Home app, and another integration such as \"Govee lights local\" may be holding UDP port 4002. Enter IP address and model by hand.",
+      "invalid_host": "This is not a valid IPv4 address.",
+      "invalid_model": "This is not a valid Govee model number, for example H6022."
+    },
+    "abort": {
+      "already_configured": "This light is already configured."
+    }
+  },
+  "entity": {
+    "select": {
+      "scene": {
+        "name": "Scene"
+      },
+      "favorite_scene": {
+        "name": "Favorite scene"
+      }
+    },
+    "button": {
+      "reload_catalog": {
+        "name": "Reload scene catalog"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "light_entity": "Light",
+          "favorites": "Favorite scenes"
+        },
+        "data_description": {
+          "light_entity": "The scene entities appear on the device of this light. Clear the field to give them their own Govee device again.",
+          "favorites": "Scenes for the extra \"Favorite scene\" selector, in the order you choose. Leave empty to remove it."
+        }
+      }
+    },
+    "abort": {
+      "not_loaded": "The light is not loaded. Wait until it is set up, then try again."
+    }
+  }
+}

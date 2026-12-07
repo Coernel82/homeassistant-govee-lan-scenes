@@ -1,0 +1,78 @@
+{
+ "_comment": "Golden packet vectors. Frames are hex, 20 bytes each, in send order. Generated 2026-12-06 from the Pyscript that played Fall correctly on a real H6022.",
+ "vectors": [
+  {
+   "model": "H6022",
+   "scene": "Rainbow",
+   "code": 42,
+   "param": "",
+   "status": "confirmed on hardware 2026-12-05 (no parameter)",
+   "frames": [
+    "a3ff01010200000000000000000000000000005e",
+    "3305042a00000000000000000000000000000018"
+   ]
+  },
+  {
+   "model": "H6022",
+   "scene": "Fall",
+   "code": 8494,
+   "param": "QQEBAS8AAxYAAwgAAQP/fwAcaGxWZAIAAv//AAAAACUAAxcAARL/fwAAAQIDBAUGBwgJCgsNDxETFRcyZAMAAf//AAAAABgAAwoAAQX/hgAKJkVlgkJEBwAB//8AAAAA",
+   "status": "confirmed on hardware 2026-12-05 (parameter starts with 0x41, header 58 5a)",
+   "frames": [
+    "a3000106585a0101012f00031600030800010394",
+    "a301ff7f001c686c5664020002ffff0000000008",
+    "a30225000317000112ff7f000001020304050604",
+    "a3030708090a0b0d0f111315173264030001ff0e",
+    "a304ff000000001800030a000105ff86000a2618",
+    "a3ff4565824244070001ffff00000000000000fe",
+    "3305042e2100000000000000000000000000003d"
+   ]
+  },
+  {
+   "model": "H6022",
+   "scene": "Breathe",
+   "code": 8505,
+   "param": "AAUAIxgAlhTd3wDj5Rb/qwD3eXbYg/+TNv06hv8=",
+   "status": "unconfirmed: parameter starts with 0x00, header 04 per AlgoClaw",
+   "frames": [
+    "a30001020405002318009614dddf00e3e516fff5",
+    "a3ffab00f77976d883ff9336fd3a86ff000000b0",
+    "330504392100000000000000000000000000002a"
+   ]
+  },
+  {
+   "model": "H6022",
+   "scene": "Flash",
+   "code": 20900,
+   "param": "AAkANgku/iyC/yH/nSM=",
+   "status": "unconfirmed: 14-byte parameter fits the first frame (govee2mqtt-style single frame)",
+   "frames": [
+    "a3ff010104090036092efe2c82ff21ff9d23008f",
+    "330504a4510000000000000000000000000000c7"
+   ]
+  },
+  {
+   "model": "H6841",
+   "scene": "Meteor",
+   "code": 38,
+   "param": "",
+   "status": "confirmed on hardware 2026-12-03 (no parameter)",
+   "frames": [
+    "a3ff01010200000000000000000000000000005e",
+    "3305042600000000000000000000000000000014"
+   ]
+  },
+  {
+   "model": "H6841",
+   "scene": "Meteor Fall",
+   "code": 24854,
+   "param": "UP8CDQFeAgEH/wAA/38A//8AAP8AAAD/AP//iwD/",
+   "status": "unconfirmed: default rule, header 02 + full parameter (govee2mqtt)",
+   "frames": [
+    "a30001020250ff020d015e020107ff0000ff7f26",
+    "a3ff00ffff0000ff000000ff00ffff8b00ff0028",
+    "3305041661000000000000000000000000000045"
+   ]
+  }
+ ]
+}

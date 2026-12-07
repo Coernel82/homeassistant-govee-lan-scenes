@@ -1,0 +1,232 @@
+{
+ "message": "Success",
+ "status": 200,
+ "data": {
+  "categories": [
+   {
+    "categoryId": 0,
+    "categoryName": "Natural",
+    "scenes": [
+     {
+      "sceneId": 11275,
+      "sceneName": "Rainbow",
+      "lightEffects": [
+       {
+        "scenceParamId": 18595,
+        "scenceParam": "",
+        "sceneCode": 42,
+        "sceneType": 0,
+        "specialEffect": []
+       }
+      ]
+     },
+     {
+      "sceneId": 11282,
+      "sceneName": "Spring\u00a0Wind",
+      "lightEffects": [
+       {
+        "scenceParamId": 18602,
+        "scenceParam": "QQEBAWQAAqcAA5kABVsA/wAAAQIDBAYHCgsMDQ4PEhQVFhcYGRodHh8gISIj",
+        "sceneCode": 8482,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     },
+     {
+      "sceneId": 11295,
+      "sceneName": "Fall",
+      "lightEffects": [
+       {
+        "scenceParamId": 18615,
+        "scenceParam": "QQEBAS8AAxYAAwgAAQP/fwAcaGxWZAIAAv//AAAAACUAAxcAARL/fwAAAQIDBAUGBwgJCgsNDxETFRcyZAMAAf//AAAAABgAAwoAAQX/hgAKJkVlgkJEBwAB//8AAAAA",
+        "sceneCode": 8494,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     },
+     {
+      "sceneId": 19397,
+      "sceneName": "Meteor",
+      "lightEffects": [
+       {
+        "scenceParamId": 29561,
+        "scenceParam": "",
+        "sceneCode": 38,
+        "sceneType": 0,
+        "specialEffect": []
+       }
+      ]
+     },
+     {
+      "sceneId": 19402,
+      "sceneName": "Milky\u00a0Way",
+      "lightEffects": [
+       {
+        "scenceParamId": 29566,
+        "scenceParam": "UAEKBjIBAv///wEBAQIKATICAf///w==",
+        "sceneCode": 19549,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 1,
+    "categoryName": "Life",
+    "scenes": [
+     {
+      "sceneId": 11309,
+      "sceneName": "Breathe",
+      "lightEffects": [
+       {
+        "scenceParamId": 18629,
+        "scenceParam": "AAUAIxgAlhTd3wDj5Rb/qwD3eXbYg/+TNv06hv8=",
+        "sceneCode": 8505,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 2,
+    "categoryName": "Zootopia 2",
+    "scenes": [
+     {
+      "sceneId": 22185,
+      "sceneName": "Flash",
+      "lightEffects": [
+       {
+        "scenceParamId": 32673,
+        "scenceParam": "AAkANgku/iyC/yH/nSM=",
+        "sceneCode": 20900,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 3,
+    "categoryName": "Festival",
+    "scenes": [
+     {
+      "sceneId": 19380,
+      "sceneName": "Halloween",
+      "lightEffects": [
+       {
+        "scenceParamId": 29544,
+        "scenceParam": "UAEYADIH/wAA/38A//8AAP8AAAD/AP//iwD/Al6LAP8BAALPAADDAIlQTkcN",
+        "sceneCode": 19533,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     },
+     {
+      "sceneId": 19393,
+      "sceneName": "Halloween",
+      "lightEffects": [
+       {
+        "scenceParamId": 29557,
+        "scenceParam": "UAEYADIH/wAA/38A//8AAP8AAAD/AP//iwD/Al7///8A/wmdAACRAIlQTkcN",
+        "sceneCode": 19544,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 4,
+    "categoryName": "Funny",
+    "scenes": [
+     {
+      "sceneId": 34198,
+      "sceneName": "Meteor Fall",
+      "lightEffects": [
+       {
+        "scenceParamId": 46437,
+        "scenceParam": "UP8CDQFeAgEH/wAA/38A//8AAP8AAAD/AP//iwD/",
+        "sceneCode": 24854,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 5,
+    "categoryName": "Universe",
+    "scenes": [
+     {
+      "sceneId": 34215,
+      "sceneName": "Milky\u00a0Way",
+      "lightEffects": [
+       {
+        "scenceParamId": 46454,
+        "scenceParam": "UAEYADIH/wAA/38A//8AAP8AAAD/AP//iwD/Al4AAP8rAAVnAABbAIlQTkcN",
+        "sceneCode": 24871,
+        "sceneType": 5,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": 6,
+    "categoryName": "Synthetic",
+    "scenes": [
+     {
+      "sceneId": 900001,
+      "sceneName": "Special",
+      "lightEffects": [
+       {
+        "scenceParamId": 900001,
+        "scenceParam": "QQEB",
+        "sceneCode": 9001,
+        "sceneType": 5,
+        "specialEffect": [
+         {
+          "supportSku": [
+           "H6841"
+          ],
+          "scenceParam": "UAEC"
+         },
+         {
+          "supportSku": [
+           "h6022"
+          ],
+          "scenceParam": "QQEBAg=="
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "sceneId": 900002,
+      "sceneName": "Broken",
+      "lightEffects": [
+       {
+        "scenceParamId": 900002,
+        "scenceParam": "",
+        "sceneCode": 0,
+        "sceneType": 0,
+        "specialEffect": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
