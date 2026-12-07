@@ -31,6 +31,8 @@ custom_components/govee_lan_scenes/
             rules.py     Regeltabelle der Modelle
             transport.py UDP senden, Suche im Netzwerk
 tests/core/   laufen ueberall (auch unter Windows)
+  data/catalogs/  vollstaendige Govee-Kataloge der eigenen Modelle (Rohdaten, JSON)
+tools/        deploy_ha.py, make_icon.py, fetch_catalogs.py (Kataloge von Govee laden)
 ```
 
 Dieselbe Trennung wie in `../Hydroponik` (dort nachsehen: Struktur, `hacs.json`, Tests, Werkzeuge).
@@ -65,8 +67,8 @@ Dieselbe Trennung wie in `../Hydroponik` (dort nachsehen: Struktur, `hacs.json`,
 - **Unbekannte Modelle:** Standardregel und im Gerät als „unbestätigt" kennzeichnen; Rückmeldeweg über GitHub.
 - **Lizenz:** entschieden: MIT.
 - **GitHub:** entschieden: `Coernel82/homeassistant-govee-lan-scenes`.
-- **Kataloge im Repository:** vorerst nur ein kleiner Ausschnitt für Tests (`tests/core/data/catalog_excerpt.json`,
-  5 KB), keine vollständigen Kataloge (sie stammen von Govee). Vom Nutzer nicht ausdrücklich entschieden.
+- **Kataloge im Repository:** entschieden (Nutzer, 07.12.): vollständige Kataloge der eigenen Modelle unter
+  `tests/core/data/catalogs/`, Tests laufen über alle Szenen; aktualisieren mit `tools/fetch_catalogs.py`.
 
 ## Transparenz
 

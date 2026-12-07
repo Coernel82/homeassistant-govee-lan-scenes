@@ -111,6 +111,9 @@ light did. That is how a model gets onto this list.
 
 - The packet logic is pure Python under `custom_components/govee_lan_scenes/core/` and has tests:
   `py -m pytest tests/core`.
+- Complete scene catalogues of the maintainer's models (H6022, H6841, H6870, H70D1) are in
+  `tests/core/data/catalogs/` (data from Govee's public scene library; refresh with `tools/fetch_catalogs.py`).
+  The tests run over all of their scenes.
 - What is known about the protocol, and how sure: [docs/protocol.md](docs/protocol.md).
 - Working notes, in German: [docs/PLAN.md](docs/PLAN.md) and [docs/STATUS.md](docs/STATUS.md).
 
