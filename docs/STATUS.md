@@ -27,8 +27,19 @@ die interne Zählung vor der Veröffentlichung und ist inhaltlich die öffentlic
 Veröffentlicht am 07.12.2026: öffentliches Repository mit Beschreibung und Themen, Release `v0.1.0` (kein
 Pre-Release, damit HACS es ohne Beta-Schalter anzeigt). Hassfest, HACS-Prüfung (mit Icon, ohne `ignore: brands`) und
 Kern-Tests auf GitHub grün. Commits mit der noreply-Adresse von GitHub (`git config user.email` nur in diesem
-Repository). Die Fassung auf dem eigenen Home Assistant trägt noch die Versionsnummer 0.2.0 und hat kein Icon; beim
-nächsten `tools/deploy_ha.py` wird das angeglichen.
+Repository). Am 07.12. nachmittags 0.1.0 mit Icon auf Home Assistant aufgespielt (Neustart), alle vier Einträge
+`loaded`, die vier Szenen-Selects verfügbar.
+
+HACS-Standardliste: Antrag gestellt am 07.12., https://github.com/hacs/default/pull/15870 (Eintrag in `integration`,
+Vorlage ausgefüllt, Links auf Release und Validate-Lauf). Laut HACS dauert die Prüfung Monate. Wird der Antrag auf
+Entwurf gesetzt: Mängel beheben, dann selbst wieder auf „ready for review“. Keine Reviews anfordern (schließt den PR).
+Arbeitskopie des Forks unter `temp/hacs-default/` (nicht versioniert).
+
+Vollständige Kataloge (Nutzer, 07.12.): H6022 (96 Szenen), H6841 (123), H6870 (160), H70D1 (89) unter
+`tests/core/data/catalogs/`, Tests laufen über alle Szenen (58 Tests grün). Auffällig: Die Daten der H6870 beginnen
+meist mit `49` oder `01`–`06`, die der H70D1 mit `4a` oder `01`–`05`, also anders als bei H6022 (`41`) und H6841
+(`50`). Für beide gilt bisher die Standardregel; ob Szenen mit Daten dort richtig laufen, muss jemand an der Leuchte
+sehen.
 
 Weitere Modelle bestätigen: Der Nutzer hat nur H6022, H6841, H6870 und H70D1. Andere Modelle bestätigen Anwender über
 GitHub-Issues (README bittet darum).
